@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Misc
+.DS_Store
+*.pem
+Thumbs.db
+*.log
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local environment variables (keep template)
+.env
+.env.*
+!.env.example
+
+# Vercel & Netlify
+.vercel
+.netlify
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE local configs
+.vscode/
+.idea/
+
+# Exclude internal skills folder from project repo
+master-engineering-skill/
+
+# Presentation decks, PDFs and local reference guides
+*.pptx
+*.pdf
+RECONCILEGST_MASTER_LEARNING_BIBLE.*
+SIH_PRESENTATION_MASTER_GUIDE.md

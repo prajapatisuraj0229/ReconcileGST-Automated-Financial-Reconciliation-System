@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.git
+.gitignore
+.github
+coverage
+docs
+stage_*
+scripts
+tests
+*.md
+*.pdf
+*.pptx
+*.log
+.env
+.env.*
