@@ -3,7 +3,7 @@
 # -----------------------------------------------------------------------------
 # Stage 1: Base image
 # -----------------------------------------------------------------------------
-FROM node:20-alpine AS base
+FROM node:26-alpine AS base
 WORKDIR /app
 RUN apk add --no-cache libc6-compat
 
@@ -35,7 +35,7 @@ RUN npm run build
 # -----------------------------------------------------------------------------
 # Stage 4: Minimal Non-Root Standalone Runner
 # -----------------------------------------------------------------------------
-FROM node:20-alpine AS runner
+FROM node:26-alpine AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
